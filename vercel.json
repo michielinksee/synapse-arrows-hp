@@ -3,6 +3,17 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.synapsearrows.com"
+        }
+      ],
+      "destination": "https://synapsearrows.com/:path*",
+      "statusCode": 301
+    },
+    {
       "source": "/about-2/",
       "destination": "/about/",
       "statusCode": 301
